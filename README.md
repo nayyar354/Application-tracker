@@ -29,9 +29,6 @@ Data is stored only in the current browser profile for this website address. It 
 - `src/App.jsx`: components, form interactions, state updates, and persistence.
 - `src/applications.js`: validation, searching, sorting, safe links, and sample data.
 - `src/App.css`: layout, responsive styling, and component styles.
-- `tests/applications.test.js`: tests for validation, filtering, and saved-data parsing.
-
-Start by reading ApplicationForm and following how onSave sends a new application back to App. Then inspect filterApplications to understand how search and status work together. Tailor the visual design and add a feature you can explain in interviews before presenting this as your own portfolio work.
 
 ## Check and build
 
@@ -40,5 +37,3 @@ Run `npm test` for the data-logic tests. Run `npm run build` to create a product
 ## Portfolio description
 
 “A responsive job application dashboard built with React and Vite. Features reusable components, validated forms, application status updates, combined search and filtering, and browser-local persistence.”
-
-Google Fonts are used when available; system font fallbacks work offline. The app itself does not send application records to a backend.
